@@ -1,5 +1,5 @@
 # Benchmarks
-* results of benchmarks from the PbfLITE.Benchmark project
+* results of benchmarks from the PbfLITE.Benchmark project - reading 10000 records with mixed content (strings, numbers, arrays) from a memory stream
 
 ``` ini
 
